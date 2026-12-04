@@ -1,5 +1,5 @@
 import random
-from day12_art import logo
+from art import logo
 EASY_LEVEL = 10
 HARD_LEVEL = 5
 
