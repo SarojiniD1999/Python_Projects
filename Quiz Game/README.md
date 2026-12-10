@@ -1,8 +1,8 @@
-Object-Oriented Programming (OOP) by breaking a true/false quiz app into separate classes and modules.
+# 🧠 Quiz Game
+## Description
+### The True or False Quiz Game is a simple and interactive Python-based application that tests users' knowledge through a series of True or False questions.
 
-How the Project Is Structured
+### Players read each statement and decide whether it is true or false. The program checks their answers, updates their score, and displays the final result at the end of the quiz.
 
-• Question class (question_model.py): Models each question with attributes like text and answer initialized via __init__.
-• Question bank (data.py): Stores a list of dictionaries containing question text and answers (often swapped later with questions fetched from Open Trivia DB).
-• QuizBrain class (quiz_brain.py): Tracks question_number and score, and handles quiz logic through methods like still_has_questions(), next_question(), and check_answer().
-• Main runner (main.py): Converts raw question dictionaries into a list of Question objects, creates a QuizBrain instance, and drives the game loop until all questions are answered.
+## Technologies Used
+### Python
